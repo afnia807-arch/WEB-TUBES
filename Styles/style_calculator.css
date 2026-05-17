@@ -1,0 +1,329 @@
+:root {
+    --pink-light: #b5e2f3; 
+    --pink-medium: #5eacf0;
+    --pink-dark: #00aeff; 
+    --pink-accent: #7d9def; 
+    --gray-light: #f5f5f5;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    background-color: var(--pink-light);
+    color: var(--pink-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Calculator Container - Enhanced with Bootstrap */
+.calculator-container {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+}
+
+/* Display Area */
+.display {
+    background-color: var(--gray-light);
+    padding: 20px 15px;
+    border-radius: 10px;
+    text-align: right;
+    min-height: 60px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+#current-operation {
+    font-size: 2.5em; 
+    font-weight: bold;
+    color: var(--pink-dark);
+    white-space: nowrap; 
+    overflow-x: auto; 
+    overflow-y: hidden; 
+    padding-bottom: 5px; 
+    scrollbar-width: thin; 
+    scrollbar-color: var(--pink-medium) transparent;
+    max-width: 100%;
+}
+
+/* Scrollbar styling */
+#current-operation::-webkit-scrollbar {
+    height: 6px;
+}
+
+#current-operation::-webkit-scrollbar-thumb {
+    background-color: var(--pink-medium);
+    border-radius: 10px;
+}
+
+#current-operation::-webkit-scrollbar-track {
+    background-color: transparent;
+}
+
+/* Button Grid - Using CSS Grid */
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Button Base Styles */
+.btn {
+    background-color: var(--pink-medium);
+    color: var(--white);
+    border: none;
+    padding: 20px;
+    font-size: 1.5em;
+    border-radius: 50%; 
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background-color: var(--pink-accent);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Operator Buttons */
+.operator {
+    background-color: var(--pink-dark);
+}
+
+.operator:hover {
+    background-color: #0099dd;
+}
+
+/* Equals Button - Spans 2 columns */
+.equals {
+    background-color: var(--pink-accent);
+    grid-column: span 2;
+    border-radius: 10px; 
+    aspect-ratio: unset; 
+}
+
+.equals:hover {
+    background-color: #6a88d6;
+}
+
+/* Clear Button */
+.clear {
+    background-color: var(--pink-medium);
+}
+
+.clear:hover {
+    background-color: #ff6b6b;
+}
+
+/* History Container */
+.history-container {
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    width: 100%;
+}
+
+.history-container h3 {
+    color: var(--pink-dark);
+    border-bottom: 2px solid var(--pink-medium);
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+#history-list {
+    max-height: 200px;
+    overflow-y: auto;
+    font-size: 0.95em;
+    padding: 0;
+    margin: 0;
+}
+
+#history-list li {
+    padding: 8px 10px;
+    border-bottom: 1px dotted var(--pink-light);
+    color: #444;
+    word-wrap: break-word;
+}
+
+#history-list li:last-child {
+    border-bottom: none;
+}
+
+/* Scrollbar for history */
+#history-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+#history-list::-webkit-scrollbar-thumb {
+    background-color: var(--pink-medium);
+    border-radius: 10px;
+}
+
+#history-list::-webkit-scrollbar-track {
+    background-color: var(--gray-light);
+}
+
+/* ======================================================= */
+/* RESPONSIVE DESIGN - Mobile First */
+/* ======================================================= */
+
+/* Extra Small Devices (phones, less than 576px) */
+@media (max-width: 575.98px) {
+    .calculator-container {
+        padding: 20px 15px;
+        border-radius: 15px;
+    }
+    
+    .display {
+        padding: 15px 10px;
+        min-height: 50px;
+    }
+    
+    #current-operation {
+        font-size: 2em;
+    }
+    
+    .btn {
+        padding: 15px;
+        font-size: 1.3em;
+    }
+    
+    .buttons-grid {
+        gap: 8px;
+    }
+    
+    .history-container {
+        padding: 15px;
+    }
+    
+    .history-container h3 {
+        font-size: 1.1em;
+    }
+    
+    #history-list {
+        max-height: 150px;
+        font-size: 0.85em;
+    }
+}
+
+/* Small Devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    #current-operation {
+        font-size: 2.2em;
+    }
+    
+    .btn {
+        padding: 18px;
+        font-size: 1.4em;
+    }
+}
+
+/* Medium Devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    .calculator-container {
+        padding: 30px;
+    }
+    
+    .display {
+        padding: 25px 20px;
+        min-height: 70px;
+    }
+    
+    #current-operation {
+        font-size: 2.8em;
+    }
+    
+    .btn {
+        padding: 22px;
+        font-size: 1.6em;
+    }
+    
+    .buttons-grid {
+        gap: 12px;
+    }
+    
+    #history-list {
+        max-height: 220px;
+    }
+}
+
+/* Large Devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+    #current-operation {
+        font-size: 3em;
+    }
+    
+    .btn {
+        padding: 25px;
+        font-size: 1.7em;
+    }
+}
+
+/* Touch device optimization */
+@media (hover: none) and (pointer: coarse) {
+    .btn {
+        padding: 20px;
+        font-size: 1.4em;
+    }
+    
+    .btn:active {
+        transform: scale(0.95);
+    }
+}
+
+/* Landscape orientation adjustments */
+@media (max-width: 767.98px) and (orientation: landscape) {
+    body {
+        padding: 10px 0;
+    }
+    
+    .calculator-container {
+        padding: 15px;
+    }
+    
+    .display {
+        min-height: 40px;
+        padding: 10px;
+    }
+    
+    #current-operation {
+        font-size: 1.8em;
+    }
+    
+    .btn {
+        padding: 12px;
+        font-size: 1.2em;
+    }
+    
+    .buttons-grid {
+        gap: 6px;
+    }
+    
+    .history-container {
+        margin-top: 15px;
+    }
+    
+    #history-list {
+        max-height: 100px;
+    }
+}

@@ -1,0 +1,268 @@
+{
+  "categories": {
+    "cleanser": [
+      {
+        "id": 101,
+        "name": "Micellar Water",
+        "brand": "Glad2Glow",
+        "skin_type": "Normal dan Sensitif",
+        "description": "Mampu membersihkan segala kotoran dan makeup di wajah dengan lembut dengan cara menuangkan ke kapas lalu mengusapnya ke wajah hingga bersih",
+        "image": "Assets/cleanser_glad2glow.jpg"
+      },
+      {
+        "id": 102,
+        "name": "Micellar Water",
+        "brand": "Garnier",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "Formula cleanser ini dasar, cocok untuk semua jenis kulit (normal cenderung sensitif), membersihkan, menghapus makeup ringan, dan menyegarkan tanpa iritasi.",
+        "image": "Assets/cleanser_garnier.jpg"
+      },
+      {
+        "id": 103,
+        "name": "Micellar Water",
+        "brand": "The Originote",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "Membersihkan makeup & kotoran tanpa perlu bilas, menenangkan, serta menghidrasi kulit. Cairannya bening, fragrance-free, dan aman buat kulit sensitif.",
+        "image": "Assets/cleanser_theoriginote.jpg"
+      },
+      {
+        "id": 104,
+        "name": "Micellar Water",
+        "brand": "Emina",
+        "skin_type": "Kering & Kusam",
+        "description": "hadir dengan varian khusus seperti HyaluBright & Smooth untuk mencerahkan dan menghaluskan (semua jenis kulit, terutama kering dan kusam) serta Made-Calm & Purify untuk kulit berjerawat dan sensitif. ",
+        "image": "Assets/cleanser_emina.jpg"
+      },
+      {
+        "id": 105,
+        "name": "Micellar Water",
+        "brand": "Pigeon",
+        "skin_type": "Sensitif",
+        "description": "Produk ini membersihkan wajah secara lembut dari kotoran, debu, dan sisa makeup tanpa menyebabkan iritasi atau kekeringan, dan dapat digunakan di seluruh wajah, mata, dan bibir.",
+        "image": "Assets/cleanser_pigeon.jpg"
+      },
+      {
+        "id": 106,
+        "name": "Cleansing Oil",
+        "brand": "Skin1004",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "formula ringan yang lembut mengangkat makeup, sunscreen, dan kotoran tanpa membuat iritasi, serta menenangkan kulit dengan kandungan Centella Asiatica, menjadikannya bersih, lembab, dan sehat. ",
+        "image": "Assets/cleanser_skin1004.jpg"
+      },
+      {
+        "id": 107,
+        "name": "Cleansing Balm",
+        "brand": "SeaMakeUp",
+        "skin_type": "Sensitif & Berjerawat",
+        "description": "diformulasikan dengan kandungan acne-fighting seperti salicylic acid, tea tree, dan centella untuk membersihkan riasan, termasuk waterproof, sambil merawat kulit berjerawat.",
+        "image": "Assets/cleanser_seamakeup.jpg"
+      },
+      {
+        "id": 108,
+        "name": "Milk Cleanser",
+        "brand": "Wardah",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "Memiliki formula 2-in-1 Action yang ringan untuk membersihkan wajah, mengangkat make-up, debu, dan kotoran dengan lembut sekaligus melembabkan kulit dengan tekstur cream yang ringan.",
+        "image": "Assets/cleanser_wardah.jpg"
+      }
+    ],
+    "facewash": [
+      {
+        "id": 201,
+        "name": "Niacinamide Brightening Cleanser",
+        "brand": "Skintific",
+        "skin_type": "Kulit Kusam dan Tidak Merata",
+        "description": "Pembersih wajah dengan busa yang kaya, diformulasikan untuk mencerahkan kulit dan menjadikannya lebih halus.",
+        "image": "Assets/facewash_skintific.jpg"
+      },
+      {
+        "id": 202,
+        "name": "Bright Stuff Face Wash Niacinamide",
+        "brand": "Emina",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "Membersihkan kotoran dan minyak sambil mencerahkan kulit, mengandung kombinasi Summer Plum extract dan Vitamin B3 (Niacinamide)",
+        "image": "Assets/facewash_emina.jpg"
+      },
+      {
+        "id": 203,
+        "name": "Sakura Glow Glowing Face Wash",
+        "brand": "Garnier",
+        "skin_type": "Kering & Sensitif",
+        "description": "Sabun cuci muka yang diperkaya dengan ekstrak Sakura dan Hyaluron Serum. Formulanya membantu kulit tampak cerah merona dan lembab.",
+        "image": "Assets/facewash_garnier.jpg"
+      },
+      {
+        "id": 204,
+        "name": "Brightening Facial Wash For All Skin",
+        "brand": "Scarlett",
+        "skin_type": "Kering & Kombinasi",
+        "description": "Face Wash ini diformulasikan dengan pH rendah sehingga lembut di kulit, nyaman, tidak membuat kering, dan menjaga skin barrier.",
+        "image": "Assets/facewash_scarlett.jpg"
+      },
+      {
+        "id": 205,
+        "name": "Milk Amino Acid Gentle Cleanser Face Wash",
+        "brand": "Glad2Glow",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "Pembersih wajah yang lembut dan kaya busa, membersihkan tanpa residu, manfaatnya menjaga kelembapan kulit, merawat skin barrier, dan membuat kulit bersih serta cerah.",
+        "image": "Assets/facewash_glad2glow.jpg"
+      },
+      {
+        "id": 206,
+        "name": "D-Panthenol Gentle Low pH Cleanser",
+        "brand": "Scora",
+        "skin_type": "Kering & Sensitif",
+        "description": " berfungsi melembapkan, menenangkan kemerahan & iritasi, serta menjaga skin barrier tanpa membuat kulit kering, ideal untuk sambil menghidrasi kulit.",
+        "image": "Assets/facewash_scora.jpg"
+      },
+      {
+        "id": 207,
+        "name": "Gentle Skin Cleanser All Skin Types",
+        "brand": "Cetaphil",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "Pembersih lembut, hipoalergenik, dan bebas sabun. Formula ini bekerja membersihkan kotoran dan riasan sambil menjaga kelembapan alami kulit, serta tidak mengiritasi kulit sensitif.",
+        "image": "Assets/facewash_cetaphil.jpg"
+      },
+      {
+        "id": 208,
+        "name": "Gokujyun Ultimate Moisturizing",
+        "brand": "Hadalabo",
+        "skin_type": "Normal dan Kering",
+        "description": "Sabun pembersih wajah dengan kandungan 2 jenis Hyaluronic Acid untuk menjaga kelembapan kulit. Membersihkan kotoran dan minyak tanpa membuat kulit terasa kering.",
+        "image": "Assets/facewash_hadalabo.jpg"
+      }
+    ],
+    "moisturizer": [
+      {
+        "id": 301,
+        "name": "Niacinamide Brightening Moisture Gel",
+        "brand": "Skintific",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "Mencerahkan kulit, mengurangi noda gelap. Mengandung MSH Niacinamide, Arbutin, Tranexamic Acid.",
+        "image": "Assets/moisturizer_skintific.jpg"
+      },
+      {
+        "id": 302,
+        "name": "Pomegranate 5% Niacinamide Brightening",
+        "brand": "Glad2Glow",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "Tekstur gel-cream, mengandung Niacinamide untuk kontrol sebum dan pori-pori, mencerahkan, serta tidak lengket",
+        "image": "Assets/moisturizer_glad2glow.jpg"
+      },
+      {
+        "id": 303,
+        "name": "Skin Barrier Water Cream Ceramide",
+        "brand": "DearMeBeauty",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "Pelembap 2-in-1 (pagi & malam) dengan formula water-based yang memberikan sensasi water burst, ringan, tidak berminyak, dan non-comedogenic.",
+        "image": "Assets/moisturizer_dearmebeauty.jpg"
+      },
+      {
+        "id": 304,
+        "name": "Water Gel Moisturizer Barrier",
+        "brand": "Emina",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "Gel ringan, hidrasi instan hingga lapisan terdalam, menenangkan kulit kemerahan, ada Niacinamide & Vitamin C.",
+        "image": "Assets/moisturizer_emina.jpg"
+      },
+      {
+        "id": 305,
+        "name": "Barrier Shield Moist",
+        "brand": "Scora",
+        "skin_type": "Sensitif & Kombinasi",
+        "description": "Pelembab ini diformulasikan untuk melembapkan, menenangkan, dan memperkuat skin barrier dengan tekstur mudah meresap tanpa rasa lengket, serta tidak meninggalkan whitecast",
+        "image": "Assets/moisturizer_scora.jpg"
+      },
+      {
+        "id": 306,
+        "name": "BiomeRepair Barrier Revive Cream ",
+        "brand": "Labore",
+        "skin_type": "Sensitif",
+        "description": "Pelembap bertekstur krim yang kaya namun mudah menyerap. Diformulasikan dengan Microbiome Technology dan Revive Complex (mengandung Ceramide NP dan Centella Asiatica)",
+        "image": "Assets/moisturizer_labore.jpg"
+      },
+      {
+        "id": 307,
+        "name": "Cicaplast Baume B5+ Soothing Balm",
+        "brand": "LaRochePosay",
+        "skin_type": "Iritasi & Sensitif",
+        "description": "Pelembap serbaguna berbentuk balm ringan yang menenangkan, memperbaiki skin barrier rusak, dengan kandungan Vitamin B5 (Panthenol) & Madecassoside, cocok untuk wajah, bibir, tubuh, bahkan bayi.",
+        "image": "Assets/moisturizer_larocheposay.jpg"
+      },
+      {
+        "id": 308,
+        "name": "Moisturizing Gel Cream",
+        "brand": "Byoma",
+        "skin_type": "Berminyak & Kombinasi",
+        "description": "Memiliki tekstur gel-krim yang ringan dan bebas minyak yang langsung menyerap, memberikan hidrasi efektif tanpa meninggalkan rasa berminyak, menghidrasi tanpa meninggalkan residu berat",
+        "image": "Assets/moisturizer_byoma.jpg"
+      }
+    ],
+    "sunscreen": [
+      {
+        "id": 401,
+        "name": "Moisturizing Gel-Cream SPF 30",
+        "brand": "Byoma",
+        "skin_type": "Sensitif & Berjerawat",
+        "description": "Memiliki tekstur krim gel yang sangat ringan, tidak berminyak, dan langsung meresap ke dalam kulit tanpa meninggalkan bekas putih sedikit pun (zero white cast).",
+        "image": "Assets/sunscreen_byoma.jpg"
+      },
+      {
+        "id": 402,
+        "name": "Skin Barrier Sunscreen Gel SPF 50+ PA++++",
+        "brand": "DearMeBeauty",
+        "skin_type": "Sensitif & Berjerawat",
+        "description": "Menawarkan perlindungan dengan tekstur gel ringan, invisible matte finish, dan zero whitecast berkat kandungan Ceramide, Hyaluronic Acid, Niacinamide, dan Aloe Vera. ",
+        "image": "Assets/sunscreen_dearmebeauty.jpg"
+      },
+      {
+        "id": 403,
+        "name": "UV Mild Milk SPF 25 PA++ Face and Body",
+        "brand": "SkinAqua",
+        "skin_type": "Kering & Sensitif",
+        "description": "Produk ini adalah tabir surya berbentuk losion ringan (milk) yang dirancang khusus untuk memberikan perlindungan (UV, polusi, blue light) yang lembut sekaligus kelembapan ekstra.",
+        "image": "Assets/sunscreen_skinaqua.jpg"
+      },
+      {
+        "id": 404,
+        "name": "Bright Fit Serum Sunscreen SPF 50 PA+++",
+        "brand": "Skintific",
+        "skin_type": "Kusam & Berminyak",
+        "description": "Kandungan Niacinamide, Alpha-Arbutin, dan Tranexamic Acid untuk mencerahkan dan menyamarkan flek hitam, dan cocok untuk kulit berminyak karena teksturnya yang ringan.",
+        "image": "Assets/sunscreen_skintific.jpg"
+      },
+      {
+        "id": 405,
+        "name": "Bright Me Up Sunscreen",
+        "brand": "Scora",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "diformulasikan hybrid SPF 40 PA++++ melindungi UVA, UVB, & blue light, dengan tekstur ringan, cepat menyerap, tidak lengket, serta diperkaya Cica, Niacinamide, dan Alpha Arbutin",
+        "image": "Assets/sunscreen_scora.jpg"
+      },
+      {
+        "id": 406,
+        "name": "Bright Tone Up Suns",
+        "brand": "OMG",
+        "skin_type": "Normal dan Kering",
+        "description": "SPF 50 PA++++, tekstur ringan, cepat meresap, tanpa whitecast, dan cocok untuk semua jenis kulit (terutama yang dituju) sebagai base makeup. Wajah langsung terlihat tone up hingga +6% lebih cerah.",
+        "image": "Assets/sunscreen_omg.jpg"
+      },
+      {
+        "id": 407,
+        "name": "Light Sunscreen Gel SPF 50 PA+++",
+        "brand": "Glad2Glow",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "Tabir surya yang ringan, mudah menyerap, dan memiliki kandungan yang dapat melindungi kulit dari sinar, membantu mengontrol minyak dan menyejukkan kulit yang mengalami iritasi.",
+        "image": "Assets/sunscreen_glad2glow.jpg"
+      },
+      {
+        "id": 408,
+        "name": "Tone Up Sunscreen SPF",
+        "brand": "Innisfree",
+        "skin_type": "Semua Jenis Kulit",
+        "description": "Sunscreen fisik (mineral) yang memberikan perlindungan tinggi terhadap sinar UVA dan UVB dengan SPF 50+ PA++++.",
+        "image": "Assets/sunscreen_innisfree.jpg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Rekomendasi Skincare</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../Styles/style_skincare.css"> 
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="../../index.html">← Portfolio</a> 
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            
+            <ul class="navbar-nav mx-auto">
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="#top-of-page" id="navHomeLink">Home</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="#tujuan-section">Tujuan</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="#koleksi-section">Koleksi</a>
+                </li>
+                
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Rekomendasi
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#cleansing">Cleansing</a></li>
+                        <li><a class="dropdown-item" href="#facial-wash">Facial Wash</a></li>
+                        <li><a class="dropdown-item" href="#moisturizer">Moisturizer</a></li>
+                        <li><a class="dropdown-item" href="#sunscreen">Sunscreen</a></li>
+                    </ul>
+                </li>
+                
+            </ul>
+
+    <div id="auth-container" class="dropdown mt-3 mt-lg-0 text-center">
+        <button id="btn-login" class="btn btn-login" style="display: none;">Login</button>
+
+        <a id="profile-dropdown-toggle" class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" style="display: none;">
+        <img id="user-photo" src="" alt="P" width="35" height="35" class="rounded-circle me-1 border border-3" style="object-fit: cover;">
+        <span id="user-name"></span>
+        </a>
+        
+        <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item disabled" id="user-email-display"></a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item text-danger" id="btn-logout">Logout</a></li>
+        </ul>
+    </div>
+    </div>
+</nav>
+
+    <section class="hero-section" id="top-of-page"> 
+    <div class="container">
+        <h1 class="hero-title text-center">Sistem Rekomendasi Skincare</h1>
+        
+        <div class="row align-items-center">
+            
+            <div class="col-lg-6 col-md-6 text-center text-md-start">
+                
+                <p class="hero-subtitle">Temukan Produk Skincare yang Sempurna untuk Kulitmu!</p>
+                <p class="hero-description">
+                    Selamat datang di platform rekomendasi skincare terpercaya! Kami hadir untuk membantu Anda menemukan produk perawatan kulit yang sesuai dengan kebutuhan dan jenis kulit Anda. Dengan sistem rekomendasi yang cerdas, kami memberikan saran produk terbaik dari berbagai kategori skincare!
+                </p>
+            </div>
+            
+            <div class="col-lg-6 col-md-6 mt-4 mt-md-0 d-flex justify-content-center">
+                <div class="hero-image-wrapper">
+                    <img src="Assets/home.JPG" alt="Foto Skincare" class="img-fluid rounded-3 hero-photo">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section class="purpose-section" id="tujuan-section">
+    <div class="container">
+        <h2 class="purpose-title">Tujuan Website</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="purpose-card">
+                    <div class="purpose-icon">✨</div>
+                    <h4>Informasi Lengkap</h4>
+                    <p>Menyediakan informasi detail tentang setiap produk skincare, termasuk brand, skintype serta deskripsi masing-masing kategori dari basic skincare.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="purpose-card">
+                    <div class="purpose-icon">🧼</div>
+                    <h4>Rekomendasi Personal</h4>
+                    <p>Memberikan rekomendasi produk skincare yang disesuaikan dengan jenis kulit, kondisi kulit, dan kebutuhan spesifik Anda untuk hasil maksimal.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="purpose-card">
+                    <div class="purpose-icon">🌿</div>
+                    <h4>Kemudahan Memilih</h4>
+                    <p>Memudahkan Anda dalam memilih produk skincare yang tepat tanpa perlu bingung dengan banyaknya pilihan di pasaran.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="showcase-section" id="koleksi-section">
+    <div class="container">
+        <h2 class="showcase-title">Koleksi Produk Skincare</h2>
+        <div class="row">
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <img src="Assets/home_cleansing.jpg" alt="Cleansing Products">
+                    <div class="product-overlay">
+                        <h3 class="product-title">Glow</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <img src="Assets/home_skincare.jpg" alt="Facial Wash Products">
+                    <div class="product-overlay">
+                        <h3 class="product-title">Bright</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <img src="Assets/home_moist.jpg" alt="Moisturizer Products">
+                    <div class="product-overlay">
+                        <h3 class="product-title">Health</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <img src="Assets/home_allskincare.jpg" alt="Sunscreen Products">
+                    <div class="product-overlay">
+                        <h3 class="product-title">Softness</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    
+    <section id="category-section" class="category-section" style="display: none;"></section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <div class="modal fade" id="loginRequiredModal" tabindex="-1" aria-labelledby="loginRequiredLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content" style="border-radius: 20px; border: none; box-shadow: 0 10px 30px rgba(107, 78, 113, 0.3);">
+            
+            <div class="modal-header" style="background-color: var(--soft-pink); border-bottom: 1px solid var(--primary-pink); border-top-left-radius: 20px; border-top-right-radius: 20px;">
+                <h5 class="modal-title" id="loginRequiredLabel" style="color: var(--text-dark); font-weight: 600; font-family: 'Playfair Display', serif;">Akses Dibatasi</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            
+            <div class="modal-body text-center" style="padding: 2rem;">
+                <h3 style="color: var(--dark-pink); margin-bottom: 1.5rem;">🔐Silakan Login Terlebih Dahulu!</h3>
+                <p style="font-size: 1.1rem; color: var(--text-dark);">
+                    Anda perlu masuk ke akun Anda untuk melihat "Rekomendasi Skincare" yang disesuaikan.
+                </p>
+            </div>
+            
+            <div class="modal-footer justify-content-center" style="border-top: none;">
+                <button type="button" class="btn btn-login" data-bs-dismiss="modal">OK, Saya Mengerti</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="productDescModal" tabindex="-1" aria-labelledby="productDescLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content" style="border-radius: 20px; border: none; box-shadow: 0 10px 30px rgba(107, 78, 113, 0.3);">
+            
+            <div class="modal-header" style="background-color: var(--soft-pink); border-bottom: 1px solid var(--primary-pink); border-top-left-radius: 20px; border-top-right-radius: 20px;">
+                <h5 class="modal-title" id="productDescLabel" style="color: var(--text-dark); font-weight: 700; font-family: 'Playfair Display', serif;">Detail Produk: <span id="modalProductName"></span></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-4 text-center">
+                        <img id="modalProductImage" src="" alt="Produk" class="img-fluid rounded-3 mb-3" style="border: 2px solid var(--soft-pink); max-height: 200px; object-fit: cover;">
+                        <p class="product-brand" id="modalProductBrand"></p>
+                    </div>
+                    <div class="col-md-8">
+                        <div class="skin-type-badge mb-3" id="modalProductSkinType"></div>
+                        <h6 style="color: var(--text-dark); font-weight: 600;">Deskripsi Lengkap:</h6>
+                        <p id="modalProductDescription" style="font-size: 1rem; line-height: 1.7; text-align: justify;"></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="modal-footer justify-content-end" style="border-top: none;">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+            </div>
+        </div>
+    </div>
+</div>
+    
+    <script type="module" src="../../Scripts/script_skincare.js"></script>
+</body>
+</html>
